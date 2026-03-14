@@ -18,3 +18,10 @@ El sistema cumple con el ciclo de vida completo de los datos :
 
 ## Capturas de Pantalla (Ejecución del Programa)
 
+  ![Mostrar Inventario](Captura%20de%20pantalla%202026-03-14%20094339.png)
+
+  ![Registrar y Editar](Captura%20de%20pantalla%202026-03-14%20094744.png)
+
+  ![Eliminar y Errores](Captura%20de%20pantalla%202026-03-14%20094756.png)
+
+  ![Prueba extra](Captura%20de%20pantalla%202026-03-14%20094804.png)
